@@ -2,6 +2,9 @@
 
 namespace AoPengCustomPlugin
 {
+    /// <summary>
+    /// 直接执行脚本的示例
+    /// </summary>
     public class MyJavaScriptLock
     {
         private string _javascriptText = @"function add(a, b) {
