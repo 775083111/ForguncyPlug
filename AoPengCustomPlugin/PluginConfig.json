@@ -4,11 +4,10 @@
   ],
   "css": [],
   "javascript": [
-    "Resources/AoPengCustomPluginCellType.js",
     "Resources/AoPengCustomPluginCommand.js"
   ],
   "serverApiAssembly": [],
-  "image": "Resources/PluginLogo.png",
+  "image": "Resources/Logo.png",
   "description": "关键计算处理模块",
   "name": "傲鹏 A10",
   "pluginType": "cellType,command",
