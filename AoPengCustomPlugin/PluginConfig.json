@@ -1,0 +1,20 @@
+{
+  "assembly": [
+    "AoPengCustomPlugin.dll"
+  ],
+  "css": [],
+  "javascript": [
+    "Resources/AoPengCustomPluginCellType.js",
+    "Resources/AoPengCustomPluginCommand.js"
+  ],
+  "serverApiAssembly": [],
+  "image": "Resources/PluginLogo.png",
+  "description": "关键计算处理模块",
+  "name": "傲鹏 A10",
+  "pluginType": "cellType,command",
+  "guid": "3b861cd1-c978-4835-8029-d46c45ee22d0",
+  "version": "1.0.0.0",
+  "dependenceVersion": "11.0.4.0",
+  "bundleJavaScript": true,
+  "bundleCSS": true
+}

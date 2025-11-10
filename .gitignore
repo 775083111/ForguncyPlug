@@ -1,0 +1,7 @@
+.vs
+bin
+obj
+launchSettings.json
+*.user
+.idea/*
+*.zip
