@@ -1,0 +1,12 @@
+{
+  "inputs": [],
+  "servers": {
+    "活字格MCP": {
+      "type": "sse",
+      "url": "https://mcp.grapecity.com.cn/mcp/huozige",
+      "headers": {
+        "token": "gcmcp_24c6e3d6-fa61-4820-8ebe-c47082b526d3_tdz3dXuVmAdBu_6-8jlxe3ff2l10qLnXTarvwfSIs7M"
+      }
+    }
+  }
+}

@@ -8,11 +8,11 @@
   ],
   "serverApiAssembly": [],
   "image": "Resources/Logo.png",
-  "description": "关键计算处理模块",
+  "description": "系统功能模块",
   "name": "傲鹏 A10",
   "pluginType": "cellType,command",
   "guid": "3b861cd1-c978-4835-8029-d46c45ee22d0",
-  "version": "1.0.0.0",
+  "version": "1.0.0.3",
   "dependenceVersion": "11.0.4.0",
   "bundleJavaScript": true,
   "bundleCSS": true

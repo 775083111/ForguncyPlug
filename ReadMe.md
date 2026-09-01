@@ -1,10 +1,16 @@
-# »î×Ö¸ñ²å¼ş
-1.²å¼ş»ù±¾ĞÅÏ¢ ÔÚ PluginConfig.json ÖĞĞŞ¸Ä
+# æ´»å­—æ ¼æ’ä»¶
+1.æ’ä»¶åŸºæœ¬ä¿¡æ¯ åœ¨ PluginConfig.json ä¸­ä¿®æ”¹
 
-## ±¾°²×°°ü°üº¬·şÎñ¶ËÃüÁî´¦Àí
+## æœ¬å®‰è£…åŒ…åŒ…å«æœåŠ¡ç«¯å‘½ä»¤å¤„ç†
 
 
-## Ê¹ÓÃËµÃ÷
-1.ĞŞ¸Ä´úÂëºó,±àÒë·¢²¼, ·¢²¼ºó°Ñpublish ÄÚÎÄ¼ş¼ĞËùÓĞÎÄ¼şÑ¹ËõÎªzip°ü.
-1.°ÑzipÔÚ»î×Ö¸ñ²å¼ş¹ÜÀíÖĞ,°²×°±¾µØ²å¼ş,Ñ¡Ôñ¸Õ²ÅÑ¹ËõµÄzip°ü°²×°¼´¿É.
+## è°ƒè¯•æ’ä»¶
+1. é™„ä»¶è¿›ç¨‹ ForguncyServerConsole.exe
 
+1. 
+## ä½¿ç”¨è¯´æ˜
+1.ä¿®æ”¹ä»£ç å,ç¼–è¯‘å‘å¸ƒ, å‘å¸ƒåæŠŠpublish å†…æ–‡ä»¶å¤¹æ‰€æœ‰æ–‡ä»¶å‹ç¼©ä¸ºzipåŒ….
+1.æŠŠzipåœ¨æ´»å­—æ ¼æ’ä»¶ç®¡ç†ä¸­,å®‰è£…æœ¬åœ°æ’ä»¶,é€‰æ‹©åˆšæ‰å‹ç¼©çš„zipåŒ…å®‰è£…å³å¯.
+
+### å‚è€ƒæ–‡æ¡£
+https://www.grapecity.com.cn/solutions/huozige/help/docs/function-reference/third-party-integration/plugindevelopment/plugindevelop/developservercommandplugin/addproperty/objectproperty

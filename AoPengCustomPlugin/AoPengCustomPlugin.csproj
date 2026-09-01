@@ -63,6 +63,11 @@
 		<None Remove="Resources\*.js" />
 		<None Remove="Resources\*.js.map" />
 	</ItemGroup>
+	<ItemGroup>
+	  <None Update="PluginConfig.json">
+	    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  </None>
+	</ItemGroup>
 	<Target Name="PostBuild" AfterTargets="PostBuildEvent">
 		<Exec Command="&quot;..\PackageTools\ForguncyPluginPackageTool.exe&quot; &quot;$(ProjectDir).&quot; &quot;$(ProjectDir)$(OutputPath)$(AssemblyName).dll&quot; $(ConfigurationName)" />
 	</Target>
